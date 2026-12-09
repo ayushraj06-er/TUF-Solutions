@@ -6,17 +6,18 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **1** | 0 | 1 | 0 | `2026-12-09` |
+| **2** | 0 | 2 | 0 | `2026-12-09` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (1)
+### DSA (2)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [CPP](./DSA/Recursion/generate-parentheses/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-09` |
+| 0001 | [327. Count Good Numbers](./DSA/General/count-good-numbers) | [CPP](./DSA/General/count-good-numbers/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-09` |
+| 0002 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [CPP](./DSA/Recursion/generate-parentheses/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-09` |
 
 ---
 
