@@ -6,19 +6,20 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **3** | 0 | 3 | 0 | `2026-12-09` |
+| **4** | 0 | 4 | 0 | `2026-12-10` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (3)
+### DSA (4)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [327. Count Good Numbers](./DSA/General/count-good-numbers) | [CPP](./DSA/General/count-good-numbers/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-09` |
-| 0002 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [CPP](./DSA/Recursion/generate-parentheses/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-09` |
-| 0003 | [166. Power Set](./DSA/General/power-set) | [CPP](./DSA/General/power-set/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-09` |
+| 0002 | [790. Count of Prime Numbers till N](./DSA/General/count-of-prime-numbers-till-n) | [CPP](./DSA/General/count-of-prime-numbers-till-n/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-10` |
+| 0003 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [CPP](./DSA/Recursion/generate-parentheses/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-09` |
+| 0004 | [166. Power Set](./DSA/General/power-set) | [CPP](./DSA/General/power-set/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-09` |
 
 ---
 
