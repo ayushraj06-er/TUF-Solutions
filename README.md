@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **7** | 0 | 7 | 0 | `2026-12-14` |
+| **8** | 0 | 8 | 0 | `2026-12-14` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (7)
+### DSA (8)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -21,8 +21,9 @@
 | 0003 | [327. Count Good Numbers](./DSA/General/count-good-numbers) | [CPP](./DSA/General/count-good-numbers/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-09` |
 | 0004 | [790. Count of Prime Numbers till N](./DSA/General/count-of-prime-numbers-till-n) | [CPP](./DSA/General/count-of-prime-numbers-till-n/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-10` |
 | 0005 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [CPP](./DSA/Recursion/generate-parentheses/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-09` |
-| 0006 | [166. Power Set](./DSA/General/power-set) | [CPP](./DSA/General/power-set/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-09` |
-| 0007 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [CPP](./DSA/Arrays/search-x-in-sorted-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-14` |
+| 0006 | [729. Lower Bound](./DSA/General/lower-bound-) | [CPP](./DSA/General/lower-bound-/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-14` |
+| 0007 | [166. Power Set](./DSA/General/power-set) | [CPP](./DSA/General/power-set/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-09` |
+| 0008 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [CPP](./DSA/Arrays/search-x-in-sorted-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-14` |
 
 ---
 
