@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **27** | 0 | 27 | 0 | `2026-12-26` |
+| **28** | 0 | 28 | 0 | `2026-12-27` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (27)
+### DSA (28)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -33,16 +33,17 @@
 | 0015 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [CPP](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-12-25` |
 | 0016 | [958. Insertion at the tail of Linked List](./DSA/Linked-List/insertion-at-the-tail-of-ll) | [CPP](./DSA/Linked-List/insertion-at-the-tail-of-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-12-24` |
 | 0017 | [967. Insertion before the value X in Linked List](./DSA/Linked-List/insertion-before-the-value-x-in-ll) | [CPP](./DSA/Linked-List/insertion-before-the-value-x-in-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-12-26` |
-| 0018 | [729. Lower Bound](./DSA/General/lower-bound-) | [CPP](./DSA/General/lower-bound-/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-14` |
-| 0019 | [166. Power Set](./DSA/General/power-set) | [CPP](./DSA/General/power-set/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-09` |
-| 0020 | [294. Reverse a String I](./DSA/Strings/reverse-a-string-i) | [CPP](./DSA/Strings/reverse-a-string-i/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-20` |
-| 0021 | [821. Reverse an array 2](./DSA/Arrays/reverse-an-array-ii) | [CPP](./DSA/Arrays/reverse-an-array-ii/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-20` |
-| 0022 | [255. Search insert position](./DSA/Binary-Search/search-insert-position) | [CPP](./DSA/Binary-Search/search-insert-position/solution.cpp) | ⚪ Unspecified | `Binary-Search` | `2026-12-16` |
-| 0023 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [CPP](./DSA/Arrays/search-x-in-sorted-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-14` |
-| 0024 | [6. Subsets I](./DSA/Recursion/subsets-i) | [CPP](./DSA/Recursion/subsets-i/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-18` |
-| 0025 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [CPP](./DSA/Recursion/subsets-ii/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-19` |
-| 0026 | [932. Sum of First N Numbers](./DSA/General/sum-of-first-n-numbers) | [CPP](./DSA/General/sum-of-first-n-numbers/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0027 | [750. Upper Bound](./DSA/General/upper-bound) | [CPP](./DSA/General/upper-bound/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
+| 0018 | [702. Largest Element](./DSA/General/largest-element) | [CPP](./DSA/General/largest-element/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-27` |
+| 0019 | [729. Lower Bound](./DSA/General/lower-bound-) | [CPP](./DSA/General/lower-bound-/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-14` |
+| 0020 | [166. Power Set](./DSA/General/power-set) | [CPP](./DSA/General/power-set/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-09` |
+| 0021 | [294. Reverse a String I](./DSA/Strings/reverse-a-string-i) | [CPP](./DSA/Strings/reverse-a-string-i/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-20` |
+| 0022 | [821. Reverse an array 2](./DSA/Arrays/reverse-an-array-ii) | [CPP](./DSA/Arrays/reverse-an-array-ii/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-20` |
+| 0023 | [255. Search insert position](./DSA/Binary-Search/search-insert-position) | [CPP](./DSA/Binary-Search/search-insert-position/solution.cpp) | ⚪ Unspecified | `Binary-Search` | `2026-12-16` |
+| 0024 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [CPP](./DSA/Arrays/search-x-in-sorted-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-14` |
+| 0025 | [6. Subsets I](./DSA/Recursion/subsets-i) | [CPP](./DSA/Recursion/subsets-i/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-18` |
+| 0026 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [CPP](./DSA/Recursion/subsets-ii/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-19` |
+| 0027 | [932. Sum of First N Numbers](./DSA/General/sum-of-first-n-numbers) | [CPP](./DSA/General/sum-of-first-n-numbers/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0028 | [750. Upper Bound](./DSA/General/upper-bound) | [CPP](./DSA/General/upper-bound/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
 
 ---
 
