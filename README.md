@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **36** | 0 | 36 | 0 | `2027-01-01` |
+| **37** | 0 | 37 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (36)
+### DSA (37)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -48,10 +48,11 @@
 | 0030 | [255. Search insert position](./DSA/Binary-Search/search-insert-position) | [CPP](./DSA/Binary-Search/search-insert-position/solution.cpp) | ⚪ Unspecified | `Binary-Search` | `2026-12-16` |
 | 0031 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [CPP](./DSA/Arrays/search-x-in-sorted-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-14` |
 | 0032 | [34. Set Matrix Zeroes](./DSA/Arrays/set-matrix-zeroes) | [CPP](./DSA/Arrays/set-matrix-zeroes/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-31` |
-| 0033 | [6. Subsets I](./DSA/Recursion/subsets-i) | [CPP](./DSA/Recursion/subsets-i/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-18` |
-| 0034 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [CPP](./DSA/Recursion/subsets-ii/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-19` |
-| 0035 | [932. Sum of First N Numbers](./DSA/General/sum-of-first-n-numbers) | [CPP](./DSA/General/sum-of-first-n-numbers/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0036 | [750. Upper Bound](./DSA/General/upper-bound) | [CPP](./DSA/General/upper-bound/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
+| 0033 | [Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [CPP](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-02` |
+| 0034 | [6. Subsets I](./DSA/Recursion/subsets-i) | [CPP](./DSA/Recursion/subsets-i/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-18` |
+| 0035 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [CPP](./DSA/Recursion/subsets-ii/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-19` |
+| 0036 | [932. Sum of First N Numbers](./DSA/General/sum-of-first-n-numbers) | [CPP](./DSA/General/sum-of-first-n-numbers/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0037 | [750. Upper Bound](./DSA/General/upper-bound) | [CPP](./DSA/General/upper-bound/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
 
 ---
 
